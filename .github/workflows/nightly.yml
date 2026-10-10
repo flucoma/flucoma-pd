@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - uses: flucoma/actions/env@main 
-      - uses: flucoma/actions/pd@v6
+      - uses: flucoma/actions/pd@v7
         with:
           branch: origin/main
 
@@ -51,7 +51,7 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - uses: flucoma/actions/env@main         
-      - uses: flucoma/actions/pd@v6
+      - uses: flucoma/actions/pd@v7
         with:
           branch: origin/main
 
@@ -71,7 +71,7 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - uses: flucoma/actions/env@main 
-      - uses: flucoma/actions/pd@v6
+      - uses: flucoma/actions/pd@v7
         with:
           branch: origin/main
 
