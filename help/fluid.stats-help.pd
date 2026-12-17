@@ -33,7 +33,7 @@
 #X text 260 249 1) audio on, f 57;
 #X text 258 355 The raw MFCC values of the current frame., f 57;
 #X obj 41 489 array set help.stats.array.mean;
-#X text 261 532 The mean values of the last 15 MFCC frames. The changes are much smoother because the mean of the last 15 frames is being taken instead of the raw values., f 57;
+#X text 261 532 The mean values of the last 99 MFCC frames. The changes are much smoother because the mean of the last 99 frames is being taken instead of the raw values., f 57;
 #N canvas 0 22 450 278 (subpatch) 0;
 #X array help.stats.array.stddev 20 float 2;
 #X coords 0 10 20 -10 200 50 1 0 0;
