@@ -26,7 +26,7 @@
 #X array help.stats.array.mean 20 float 2;
 #X coords 0 100 20 -100 200 50 1 0 0;
 #X restore 51 536 graph;
-#X obj 41 462 fluid.stats 20 -history 15;
+#X obj 41 462 fluid.stats 20 -history 99;
 #X obj 51 310 array set help.stats.array.mfcc;
 #X text 42 105 2) play the acoustic bass sample;
 #X obj 259 250 cnv 15 15 15 empty empty empty 20 12 0 14 #c6ffc7 #404040 0;
